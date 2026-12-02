@@ -31,8 +31,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 4174596776957731486}
   serializedVersion: 2
-  m_LocalRotation: {x: -0.117595, y: 0.7595477, z: -0.14325723, w: -0.62348706}
-  m_LocalPosition: {x: 4.8200254, y: 2.5921102, z: 0.45764142}
+  m_LocalRotation: {x: 0.101967886, y: -0.47293168, z: 0.055211686, w: 0.8734356}
+  m_LocalPosition: {x: 5.8364205, y: 2.5691767, z: -3.9228244}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -96,12 +96,12 @@ MonoBehaviour:
   TargetOffset: {x: 0, y: 1, z: 0}
   TrackerSettings:
     BindingMode: 4
-    PositionDamping: {x: 1, y: 1, z: 1}
+    PositionDamping: {x: 2, y: 2, z: 2}
     AngularDampingMode: 0
     RotationDamping: {x: 1, y: 1, z: 1}
     QuaternionDamping: 1
   OrbitStyle: 0
-  Radius: 5
+  Radius: 7
   Orbits:
     Top:
       Radius: 2
@@ -115,7 +115,7 @@ MonoBehaviour:
     SplineCurvature: 0.5
   RecenteringTarget: 2
   HorizontalAxis:
-    Value: -126.41854
+    Value: -96.896805
     Center: 0
     Range: {x: -180, y: 180}
     Wrap: 1
@@ -125,9 +125,9 @@ MonoBehaviour:
       Time: 2
     Restrictions: 0
   VerticalAxis:
-    Value: 10.627435
+    Value: 5.32123
     Center: 17.5
-    Range: {x: -45, y: 45}
+    Range: {x: -45, y: 89}
     Wrap: 0
     Recentering:
       Enabled: 0
@@ -284,7 +284,7 @@ MonoBehaviour:
     UseFollowTarget:
       Enabled: 0
       YOffset: 0
-    Strategy: 1
+    Strategy: 0
     MaximumEffort: 4
     SmoothingTime: 0
     Damping: 0.2
@@ -319,10 +319,10 @@ MonoBehaviour:
     Damping: 0
     SmoothingTime: 0
   TerrainResolution:
-    Enabled: 0
+    Enabled: 1
     TerrainLayers:
       serializedVersion: 2
-      m_Bits: 1
+      m_Bits: 256
     MaximumRaycast: 10
     Damping: 0.5
 --- !u!1 &4273301406675781634
@@ -353,8 +353,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 4273301406675781634}
   serializedVersion: 2
-  m_LocalRotation: {x: -0.11116407, y: 0.7609836, z: -0.13542289, w: -0.62466574}
-  m_LocalPosition: {x: 4.8200254, y: 2.5921102, z: 0.45764142}
+  m_LocalRotation: {x: -0.031471506, y: 0.9656151, z: -0.21658796, w: -0.14030954}
+  m_LocalPosition: {x: 0.945825, y: 2.4660635, z: 3.0728836}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -903,15 +903,27 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7050190990694853149, guid: b9142656b98fe4e4e98e1bad2bfcbf93, type: 3}
       propertyPath: m_LocalScale.x
-      value: 0.39559
+      value: 0.3
       objectReference: {fileID: 0}
     - target: {fileID: 7050190990694853149, guid: b9142656b98fe4e4e98e1bad2bfcbf93, type: 3}
       propertyPath: m_LocalScale.y
-      value: 0.3644
+      value: 0.3
       objectReference: {fileID: 0}
     - target: {fileID: 7050190990694853149, guid: b9142656b98fe4e4e98e1bad2bfcbf93, type: 3}
       propertyPath: m_LocalScale.z
-      value: 1.5109682
+      value: 0.3
+      objectReference: {fileID: 0}
+    - target: {fileID: 7050190990694853149, guid: b9142656b98fe4e4e98e1bad2bfcbf93, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7050190990694853149, guid: b9142656b98fe4e4e98e1bad2bfcbf93, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.92
+      objectReference: {fileID: 0}
+    - target: {fileID: 7050190990694853149, guid: b9142656b98fe4e4e98e1bad2bfcbf93, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -0.113
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
