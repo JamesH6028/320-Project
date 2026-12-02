@@ -22,7 +22,6 @@ public class PlayerController : MonoBehaviour
         public float _moveSpeed;
         public float _rotationSpeed;
         public float _biteRotationSpeed;
-        public float _backwardsMoveSpeed;
         public float _backwardsRotationSpeed;
         public float _sprintMultiplier;
         public float _minSnapAngle;
@@ -59,6 +58,8 @@ public class PlayerController : MonoBehaviour
         public float _overlapBoxZCenter;
         public Vector3 _overlapBoxHalfWidth;
         public Vector3 _hingeAnchor;
+        public Vector3 _pushInertiaTensor = Vector3.one;
+        public Vector3 _pullInertiaTensor = Vector3.one;
         public GameObject _biteInfoObject;
         public float _autoBreakWaitTime;
     }
@@ -239,7 +240,7 @@ public class PlayerController : MonoBehaviour
 
         // position
         Vector3 position = transform.position;
-        position += -transform.forward * Vector2.ClampMagnitude(_moveInput, 1).magnitude * _movement._backwardsMoveSpeed * _moveMultiplier * Time.fixedDeltaTime;
+        position += -transform.forward * Vector2.ClampMagnitude(_moveInput, 1).magnitude * _movement._moveSpeed * _moveMultiplier * Time.fixedDeltaTime;
         if (_moveInput != Vector2.zero)
         {
             _rb.MoveRotation(rotation);
@@ -255,10 +256,18 @@ public class PlayerController : MonoBehaviour
 
         if (Quaternion.Angle(transform.rotation, desiredRot) > 95)
         {
+            if(_hj.connectedBody != null)
+            {
+                _hj.connectedBody.inertiaTensor = _biting._pullInertiaTensor;
+            }
             BackwardsMovementUpdate(false, _movement._biteRotationSpeed);
         }
         else if (Quaternion.Angle(transform.rotation, desiredRot) < 85)
         {
+            if(_hj.connectedBody != null)
+            {
+                _hj.connectedBody.inertiaTensor = _biting._pushInertiaTensor;
+            }
             ForwardsMovementUpdate(false, _movement._biteRotationSpeed);
         }
     }
@@ -422,6 +431,7 @@ public class PlayerController : MonoBehaviour
                 _hj.axis = transform.up;
                 if (rbOther != null)
                 {
+                    rbOther.automaticInertiaTensor = false;
                     _hj.connectedBody = rbOther;
                     _hj.enableCollision = true;
                 }
@@ -454,6 +464,7 @@ public class PlayerController : MonoBehaviour
             if (_hj.connectedBody != null)
             {
                 ResetVelocity(_hj.connectedBody);
+                _hj.connectedBody.automaticInertiaTensor = true;
             }
             ResetVelocity(_rb);
             Destroy(_hj);

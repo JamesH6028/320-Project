@@ -2180,6 +2180,10 @@ PrefabInstance:
       value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 7050695393249127689, guid: bc75332d7a88052469ea85eb517518b9, type: 3}
+      propertyPath: m_Constraints
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7050695393249127689, guid: bc75332d7a88052469ea85eb517518b9, type: 3}
       propertyPath: m_CollisionDetection
       value: 1
       objectReference: {fileID: 0}

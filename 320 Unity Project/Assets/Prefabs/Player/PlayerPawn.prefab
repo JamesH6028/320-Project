@@ -31,8 +31,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 4174596776957731486}
   serializedVersion: 2
-  m_LocalRotation: {x: 0.101967886, y: -0.47293168, z: 0.055211686, w: 0.8734356}
-  m_LocalPosition: {x: 5.8364205, y: 2.5691767, z: -3.9228244}
+  m_LocalRotation: {x: 0.09394243, y: -0.5818262, z: 0.067897394, w: 0.8050113}
+  m_LocalPosition: {x: 6.6179266, y: 2.5691767, z: -2.2996905}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -353,8 +353,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 4273301406675781634}
   serializedVersion: 2
-  m_LocalRotation: {x: -0.031471506, y: 0.9656151, z: -0.21658796, w: -0.14030954}
-  m_LocalPosition: {x: 0.945825, y: 2.4660635, z: 3.0728836}
+  m_LocalRotation: {x: 0.102680676, y: -0.5810545, z: 0.07421302, w: 0.8039433}
+  m_LocalPosition: {x: 6.6179266, y: 2.5691767, z: -2.2996905}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -816,6 +816,30 @@ PrefabInstance:
     - target: {fileID: 4916690343340556460, guid: b9142656b98fe4e4e98e1bad2bfcbf93, type: 3}
       propertyPath: _movement._sprintMultiplier
       value: 0.6
+      objectReference: {fileID: 0}
+    - target: {fileID: 4916690343340556460, guid: b9142656b98fe4e4e98e1bad2bfcbf93, type: 3}
+      propertyPath: _biting._pullInertiaTensor.x
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 4916690343340556460, guid: b9142656b98fe4e4e98e1bad2bfcbf93, type: 3}
+      propertyPath: _biting._pullInertiaTensor.y
+      value: 4
+      objectReference: {fileID: 0}
+    - target: {fileID: 4916690343340556460, guid: b9142656b98fe4e4e98e1bad2bfcbf93, type: 3}
+      propertyPath: _biting._pullInertiaTensor.z
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 4916690343340556460, guid: b9142656b98fe4e4e98e1bad2bfcbf93, type: 3}
+      propertyPath: _biting._pushInertiaTensor.x
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 4916690343340556460, guid: b9142656b98fe4e4e98e1bad2bfcbf93, type: 3}
+      propertyPath: _biting._pushInertiaTensor.y
+      value: 15
+      objectReference: {fileID: 0}
+    - target: {fileID: 4916690343340556460, guid: b9142656b98fe4e4e98e1bad2bfcbf93, type: 3}
+      propertyPath: _biting._pushInertiaTensor.z
+      value: 3
       objectReference: {fileID: 0}
     - target: {fileID: 4916690343340556460, guid: b9142656b98fe4e4e98e1bad2bfcbf93, type: 3}
       propertyPath: _biting._overlapBoxHalfWidth.x
