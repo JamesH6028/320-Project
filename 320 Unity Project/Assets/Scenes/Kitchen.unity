@@ -2616,6 +2616,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Display Shelf (3)
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: e419a030bdc2c11488e2b1bc68d92a36, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -4268,6 +4272,10 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: 43355c75a0066ae4b80c8fa4bc2ac4a5, type: 3}
       propertyPath: m_Name
       value: Stool LOW
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 43355c75a0066ae4b80c8fa4bc2ac4a5, type: 3}
+      propertyPath: m_Layer
+      value: 6
       objectReference: {fileID: 0}
     - target: {fileID: 7954491170683322010, guid: 43355c75a0066ae4b80c8fa4bc2ac4a5, type: 3}
       propertyPath: m_Layer
@@ -13574,6 +13582,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Stool LOW (2)
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 43355c75a0066ae4b80c8fa4bc2ac4a5, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
     - target: {fileID: 7954491170683322010, guid: 43355c75a0066ae4b80c8fa4bc2ac4a5, type: 3}
       propertyPath: m_Layer
       value: 6
@@ -15785,6 +15797,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Stool LOW (1)
       objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 43355c75a0066ae4b80c8fa4bc2ac4a5, type: 3}
+      propertyPath: m_Layer
+      value: 6
+      objectReference: {fileID: 0}
     - target: {fileID: 7954491170683322010, guid: 43355c75a0066ae4b80c8fa4bc2ac4a5, type: 3}
       propertyPath: m_Layer
       value: 6
@@ -16372,7 +16388,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1465612019}
   - component: {fileID: 1465612020}
-  m_Layer: 6
+  m_Layer: 0
   m_Name: table mid
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -16504,6 +16520,10 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: e419a030bdc2c11488e2b1bc68d92a36, type: 3}
       propertyPath: m_Name
       value: Display Shelf
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: e419a030bdc2c11488e2b1bc68d92a36, type: 3}
+      propertyPath: m_Layer
+      value: 6
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -18088,7 +18108,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1685578910}
   - component: {fileID: 1685578911}
-  m_Layer: 6
+  m_Layer: 0
   m_Name: table top
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -18189,59 +18209,59 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6478301828315345602, guid: 19d1cedc78d5c374c8e15ebde294f041, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 5.8364205
+      value: -4.397479
       objectReference: {fileID: 0}
     - target: {fileID: 6478301828315345602, guid: 19d1cedc78d5c374c8e15ebde294f041, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 2.5691767
+      value: 0.9228201
       objectReference: {fileID: 0}
     - target: {fileID: 6478301828315345602, guid: 19d1cedc78d5c374c8e15ebde294f041, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -3.9228244
+      value: -5.4672346
       objectReference: {fileID: 0}
     - target: {fileID: 6478301828315345602, guid: 19d1cedc78d5c374c8e15ebde294f041, type: 3}
       propertyPath: m_LocalRotation.w
-      value: 0.8734357
+      value: 0.94148064
       objectReference: {fileID: 0}
     - target: {fileID: 6478301828315345602, guid: 19d1cedc78d5c374c8e15ebde294f041, type: 3}
       propertyPath: m_LocalRotation.x
-      value: 0.101967886
+      value: 0.0001914735
       objectReference: {fileID: 0}
     - target: {fileID: 6478301828315345602, guid: 19d1cedc78d5c374c8e15ebde294f041, type: 3}
       propertyPath: m_LocalRotation.y
-      value: -0.4729317
+      value: 0.33706713
       objectReference: {fileID: 0}
     - target: {fileID: 6478301828315345602, guid: 19d1cedc78d5c374c8e15ebde294f041, type: 3}
       propertyPath: m_LocalRotation.z
-      value: 0.05521167
+      value: -0.000068528556
       objectReference: {fileID: 0}
     - target: {fileID: 7539747969249496071, guid: 19d1cedc78d5c374c8e15ebde294f041, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 2.029343
+      value: -4.397479
       objectReference: {fileID: 0}
     - target: {fileID: 7539747969249496071, guid: 19d1cedc78d5c374c8e15ebde294f041, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 1.49364
+      value: 0.9228201
       objectReference: {fileID: 0}
     - target: {fileID: 7539747969249496071, guid: 19d1cedc78d5c374c8e15ebde294f041, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -1.4375445
+      value: -5.4672346
       objectReference: {fileID: 0}
     - target: {fileID: 7539747969249496071, guid: 19d1cedc78d5c374c8e15ebde294f041, type: 3}
       propertyPath: m_LocalRotation.w
-      value: 0.8722766
+      value: 0.94129497
       objectReference: {fileID: 0}
     - target: {fileID: 7539747969249496071, guid: 19d1cedc78d5c374c8e15ebde294f041, type: 3}
       propertyPath: m_LocalRotation.x
-      value: 0.11144888
+      value: 0.018700378
       objectReference: {fileID: 0}
     - target: {fileID: 7539747969249496071, guid: 19d1cedc78d5c374c8e15ebde294f041, type: 3}
       propertyPath: m_LocalRotation.y
-      value: -0.47230414
+      value: 0.33700064
       objectReference: {fileID: 0}
     - target: {fileID: 7539747969249496071, guid: 19d1cedc78d5c374c8e15ebde294f041, type: 3}
       propertyPath: m_LocalRotation.z
-      value: 0.060345262
+      value: -0.0066950386
       objectReference: {fileID: 0}
     - target: {fileID: 9088295621515599205, guid: 19d1cedc78d5c374c8e15ebde294f041, type: 3}
       propertyPath: m_Name
@@ -20177,6 +20197,10 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: e419a030bdc2c11488e2b1bc68d92a36, type: 3}
       propertyPath: m_Name
       value: Display Shelf (2)
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: e419a030bdc2c11488e2b1bc68d92a36, type: 3}
+      propertyPath: m_Layer
+      value: 6
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -23343,6 +23367,10 @@ PrefabInstance:
     - target: {fileID: 919132149155446097, guid: e419a030bdc2c11488e2b1bc68d92a36, type: 3}
       propertyPath: m_Name
       value: Display Shelf (1)
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: e419a030bdc2c11488e2b1bc68d92a36, type: 3}
+      propertyPath: m_Layer
+      value: 6
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
