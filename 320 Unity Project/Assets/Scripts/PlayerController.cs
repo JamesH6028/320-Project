@@ -66,6 +66,7 @@ public class PlayerController : MonoBehaviour
     [SerializeField] private Biting _biting;
 
     private bool _autoBreakBiteStarted;
+    private bool _canBite = true;
     private HingeJoint _hj;
     #endregion
 
@@ -350,6 +351,7 @@ public class PlayerController : MonoBehaviour
         {
             _playerCollider.material = null;
             _isJumping = false;
+            _canBite = true;
         }
         else
         {
@@ -418,7 +420,7 @@ public class PlayerController : MonoBehaviour
 
     public void OnAttack(InputAction.CallbackContext context)
     {
-        if (context.performed)
+        if (context.performed && _canBite)
         {
             DestroyHingeJoint();
             RaycastHit rayInfo;
@@ -452,7 +454,10 @@ public class PlayerController : MonoBehaviour
         {
             _autoBreakBiteStarted = true;
             yield return new WaitForSeconds(_biting._autoBreakWaitTime);
-            DestroyHingeJoint();
+            if(!_grounded){ 
+                DestroyHingeJoint();
+                _canBite = false;
+            }
             _autoBreakBiteStarted = false;
         }
     }
